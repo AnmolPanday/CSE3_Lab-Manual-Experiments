@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Times New Roman", Times, serif;
+}
+
+div {
+  margin: 15px;
+}
+.site-nav {
+  background-color: #d3d3d3;
+  padding: 10px 0px;
+  font-size: 20px;
+  text-align: center;
+}
+
+.nav-title {
+  color: #000000;
+}
+
+.highlight {
+  color: #e03c28;
+}
+
+.container2 span {
+  background-color: #90ee90;
+  color: #4b0082;
+  padding: 4px;
+}
+.container1 span {
+  background-color: #add8e6;
+  color: #4b0082;
+  padding: 4px;
+}
